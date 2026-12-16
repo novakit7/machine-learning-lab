@@ -1,0 +1,39 @@
+,match_id,series_name,match_desc,match_format,team1,team2,venue,city,status,start_date
+0,151613,"Sri Lanka tour of India, 2026",1st ODI,ODI,India,Sri Lanka,ACA-VDCA Cricket Stadium,Visakhapatnam,Sri Lanka won by 6 wkts,2026-12-13 08:30:00+00:00
+1,151217,"New Zealand tour of Australia, 2026-27",1st Test,TEST,Australia,New Zealand,Perth Stadium,Perth,Match drawn,2026-12-09 02:20:00+00:00
+2,176459,"England tour of South Africa, 2026-27",3 Days Warm-Up Match,TEST,Cricket South Africa Invitation XI,England,Kingsmead,Durban,Match drawn,2026-12-09 07:30:00+00:00
+3,185707,"Gelephu Men's T20I Series, 2026",Final,T20,Nepal A,Bahrain,Gelephu International Cricket Ground,Gelephu,Nepal A won by 27 runs,2026-12-13 08:00:00+00:00
+4,185706,"Gelephu Men's T20I Series, 2026",4th and 5th Place Play-off,T20,Maldives,Thailand,Gelephu International Cricket Ground,Gelephu,Maldives won by 118 runs,2026-12-13 04:00:00+00:00
+5,185705,"Gelephu Men's T20I Series, 2026",Qualifier 1 (W E 1 v W E 2),T20,Nepal A,Bhutan,Gelephu International Cricket Ground,Gelephu,Nepal A won by 146 runs,2026-12-12 08:00:00+00:00
+6,185704,"Gelephu Men's T20I Series, 2026",Eliminator 2 (3 v 4),T20,Bhutan,Thailand,Gelephu International Cricket Ground,Gelephu,Bhutan won by 29 runs,2026-12-11 07:30:00+00:00
+7,185703,"Gelephu Men's T20I Series, 2026",Eliminator 1 (2 v 5),T20,Nepal A,Maldives,Gelephu International Cricket Ground,Gelephu,Nepal A won by 103 runs,2026-12-11 03:30:00+00:00
+8,185702,"Gelephu Men's T20I Series, 2026",10th Match,T20,Nepal A,Maldives,Gelephu International Cricket Ground,Gelephu,Nepal A won by 164 runs,2026-12-09 08:00:00+00:00
+9,185701,"Gelephu Men's T20I Series, 2026",9th Match,T20,Thailand,Bahrain,Gelephu International Cricket Ground,Gelephu,Bahrain won by 6 wkts  -  16 over game due to bad weather ,2026-12-09 04:00:00+00:00
+10,185739,"Bhutan T20I Tri-Series, 2026",2nd Match,T20,Bahrain,Bhutan,Gelephu International Cricket Ground,Gelephu,Bahrain won by 43 runs,2026-12-15 07:30:00+00:00
+11,185738,"Bhutan T20I Tri-Series, 2026",1st Match,T20,Maldives,Bhutan,Gelephu International Cricket Ground,Gelephu,Maldives won by 24 runs,2026-12-15 03:30:00+00:00
+12,185750,"Cambodia tour of Indonesia, 2026",5th Match,T20,Cambodia,Indonesia,Udayana Cricket Ground,Bali,Indonesia won by 9 wkts,2026-12-14 01:30:00+00:00
+13,185749,"Cambodia tour of Indonesia, 2026",4th T20I,T20,Cambodia,Indonesia,Udayana Cricket Ground,Bali,Indonesia won by 8 wkts,2026-12-13 01:30:00+00:00
+14,185748,"Cambodia tour of Indonesia, 2026",3rd T20I,T20,Cambodia,Indonesia,Udayana Cricket Ground,Bali,Indonesia won by 7 wkts,2026-12-11 06:00:00+00:00
+15,185747,"Cambodia tour of Indonesia, 2026",2nd T20I,T20,Indonesia,Cambodia,Udayana Cricket Ground,Bali,Indonesia won by 56 runs (17 overs game due to rain),2026-12-11 01:30:00+00:00
+16,185746,"Cambodia tour of Indonesia, 2026",1st T20I,T20,Cambodia,Indonesia,Udayana Cricket Ground,Bali,Indonesia won by 10 wkts,2026-12-10 00:30:00+00:00
+17,178337,ICC Cricket World Cup Qualifier Play-off 2026,19th Match,ODI,Uganda,Italy,Tribhuvan University International Cricket Ground,Kirtipur,Italy won by 4 wkts,2026-12-15 03:15:00+00:00
+18,178343,ICC Cricket World Cup Qualifier Play-off 2026,20th Match,ODI,United Arab Emirates,Kuwait,Mulpani Cricket Ground,Kathmandu,Kuwait won by 7 wkts,2026-12-15 03:15:00+00:00
+19,178323,ICC Cricket World Cup Qualifier Play-off 2026,17th Match,ODI,Canada,Nepal,Tribhuvan University International Cricket Ground,Kirtipur,Nepal won by 5 wkts,2026-12-14 03:15:00+00:00
+20,178333,ICC Cricket World Cup Qualifier Play-off 2026,18th Match,ODI,Jersey,Namibia,Mulpani Cricket Ground,Kathmandu,Namibia won by 6 wkts,2026-12-14 03:15:00+00:00
+21,178320,ICC Cricket World Cup Qualifier Play-off 2026,16th Match,ODI,Italy,United Arab Emirates,Mulpani Cricket Ground,Kathmandu,United Arab Emirates won by 6 wkts,2026-12-13 03:15:00+00:00
+22,178317,ICC Cricket World Cup Qualifier Play-off 2026,15th Match,ODI,Uganda,Kuwait,Tribhuvan University International Cricket Ground,Kirtipur,Uganda won by 15 runs,2026-12-13 03:15:00+00:00
+23,178301,ICC Cricket World Cup Qualifier Play-off 2026,13th Match,ODI,Jersey,Nepal,Tribhuvan University International Cricket Ground,Kirtipur,Nepal won by 3 wkts,2026-12-12 03:15:00+00:00
+24,178307,ICC Cricket World Cup Qualifier Play-off 2026,14th Match,ODI,Namibia,Canada,Mulpani Cricket Ground,Kathmandu,Canada won by 6 wkts,2026-12-12 03:15:00+00:00
+25,178290,ICC Cricket World Cup Qualifier Play-off 2026,11th Match,ODI,Nepal,United Arab Emirates,Tribhuvan University International Cricket Ground,Kirtipur,Nepal won by 64 runs,2026-12-10 03:15:00+00:00
+26,178291,ICC Cricket World Cup Qualifier Play-off 2026,12th Match,ODI,Namibia,Kuwait,Mulpani Cricket Ground,Kathmandu,Namibia won by 240 runs,2026-12-10 03:15:00+00:00
+27,178283,ICC Cricket World Cup Qualifier Play-off 2026,10th Match,ODI,Uganda,Jersey,Mulpani Cricket Ground,Kathmandu,Uganda won by 32 runs,2026-12-09 03:15:00+00:00
+28,178280,ICC Cricket World Cup Qualifier Play-off 2026,9th Match,ODI,Canada,Italy,Tribhuvan University International Cricket Ground,Kirtipur,Italy won by 6 wkts,2026-12-09 03:15:00+00:00
+29,148019,"Bangladesh tour of South Africa, 2026",3rd T20I,T20,Bangladesh,South Africa,SuperSport Park,Centurion,No result due to rain,2026-12-13 16:00:00+00:00
+30,148017,"Bangladesh tour of South Africa, 2026",2nd T20I,T20,South Africa,Bangladesh,Willowmoore Park,Benoni,No result due to rain,2026-12-12 16:00:00+00:00
+31,148006,"Bangladesh tour of South Africa, 2026",1st T20I,T20,Bangladesh,South Africa,Diamond Oval,Kimberley,South Africa won by 7 wkts,2026-12-10 16:00:00+00:00
+32,179699,"Uzbekistan tour of Singapore, 2026",3rd T20I,T20,Singapore,Uzbekistan,Singapore National Cricket Ground,Singapore,Match abandoned due to rain,2026-12-13 10:00:00+00:00
+33,179688,"Uzbekistan tour of Singapore, 2026",2nd T20I,T20,Singapore,Uzbekistan,Singapore National Cricket Ground,Singapore,Match abandoned without toss,2026-12-11 10:00:00+00:00
+34,179674,"Uzbekistan tour of Singapore, 2026",1st T20I,T20,Singapore,Uzbekistan,Singapore National Cricket Ground,Singapore,Singapore won by 119 runs,2026-12-09 10:00:00+00:00
+35,177913,"Mali tour of Gambia, 2026",3rd T20I,T20,Mali,Gambia,MRC Cricket Oval,Serrekunda,Mali won by 3 runs,2026-12-15 13:00:00+00:00
+36,177911,"Mali tour of Gambia, 2026",2nd T20I,T20,Mali,Gambia,MRC Cricket Oval,Serrekunda,Mali won by 7 runs,2026-12-13 13:00:00+00:00
+37,177901,"Mali tour of Gambia, 2026",1st T20I,T20,Gambia,Mali,MRC Cricket Oval,Serrekunda,Gambia won by 64 runs,2026-12-12 13:00:00+00:00
